@@ -12,13 +12,11 @@ npm install
 npm run dev
 ```
 
-## Put it online
+## Put it on GitHub Pages
 
-The site is hosted on Vercel, on its own address.
-
-1. Sign in at https://vercel.com with GitHub and choose Add New > Project.
-2. Import `tracker-2027` and press Deploy. The settings are found automatically.
-3. Every push to `main` then updates the site.
+1. Push this folder to a GitHub repository, on the `main` branch.
+2. In the repository, open Settings > Pages and set Source to **GitHub Actions**.
+3. Every push to `main` then tests, builds and publishes the site. If the first run failed before step 2, open Actions and run it again.
 
 ## Your data
 
