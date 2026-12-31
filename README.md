@@ -2,6 +2,8 @@
 
 A React website for daily habits, goals, rewards, money and notes. It installs on a phone like an app and works offline.
 
+**Live site:** https://piyushk2477.github.io/tracker-2027/
+
 ## Run it on your computer
 
 ```bash
